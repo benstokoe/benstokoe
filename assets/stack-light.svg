@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" role="img" aria-labelledby="stackTitle">
+  <title id="stackTitle">Core stack: React, Next.js, TypeScript, GraphQL, Tailwind, Redux, Astro</title>
+  <defs>
+    <style>
+      .label { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 2px; fill: #7c7f93; }
+      .chip { font: 600 15.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #4c4f69; }
+    </style>
+  </defs>
+  <rect x="6" y="6" width="1188" height="92" rx="22" fill="#eff1f5" stroke="#ccd0da" stroke-width="1.5"/>
+  <text x="40" y="57" class="label">CORE STACK</text>
+  <path d="M170 30v44" stroke="#ccd0da" stroke-width="1.5"/>
+
+  <g>
+    <rect x="200" y="31" width="104" height="42" rx="21" fill="#e6e9ef" stroke="#ccd0da"/>
+    <circle cx="220" cy="52" r="4.5" fill="#04a5e5"/>
+    <text x="234" y="57.5" class="chip">React</text>
+  </g>
+  <g>
+    <rect x="314" y="31" width="122" height="42" rx="21" fill="#e6e9ef" stroke="#ccd0da"/>
+    <circle cx="334" cy="52" r="4.5" fill="#7c7f93"/>
+    <text x="348" y="57.5" class="chip">Next.js</text>
+  </g>
+  <g>
+    <rect x="446" y="31" width="148" height="42" rx="21" fill="#e6e9ef" stroke="#ccd0da"/>
+    <circle cx="466" cy="52" r="4.5" fill="#1e66f5"/>
+    <text x="480" y="57.5" class="chip">TypeScript</text>
+  </g>
+  <g>
+    <rect x="604" y="31" width="126" height="42" rx="21" fill="#e6e9ef" stroke="#ccd0da"/>
+    <circle cx="624" cy="52" r="4.5" fill="#ea76cb"/>
+    <text x="638" y="57.5" class="chip">GraphQL</text>
+  </g>
+  <g>
+    <rect x="740" y="31" width="132" height="42" rx="21" fill="#e6e9ef" stroke="#ccd0da"/>
+    <circle cx="760" cy="52" r="4.5" fill="#179299"/>
+    <text x="774" y="57.5" class="chip">Tailwind</text>
+  </g>
+  <g>
+    <rect x="882" y="31" width="112" height="42" rx="21" fill="#e6e9ef" stroke="#ccd0da"/>
+    <circle cx="902" cy="52" r="4.5" fill="#8839ef"/>
+    <text x="916" y="57.5" class="chip">Redux</text>
+  </g>
+  <g>
+    <rect x="1004" y="31" width="108" height="42" rx="21" fill="#e6e9ef" stroke="#ccd0da"/>
+    <circle cx="1024" cy="52" r="4.5" fill="#fe640b"/>
+    <text x="1038" y="57.5" class="chip">Astro</text>
+  </g>
+</svg>

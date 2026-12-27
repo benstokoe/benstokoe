@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Ben Stokoe — I build the front end of sites you already use.</title>
+  <desc id="heroDesc">Ben Stokoe, senior front-end developer in London. Twelve years in tech, nine in React. Available for contract work.</desc>
+  <defs>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#4c4f69" flood-opacity="0.16"/>
+    </filter>
+    <filter id="shadowSmall" x="-35%" y="-35%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#4c4f69" flood-opacity="0.14"/>
+    </filter>
+    <style>
+      .kicker { font: 600 13.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 2.2px; fill: #6c6f85; }
+      .headline { font: 700 55px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: -2.3px; fill: #4c4f69; }
+      .status { font: 600 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #4c4f69; }
+      .stats { font: 500 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.7px; fill: #6c6f85; }
+      .tag { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #eff1f5; }
+      .url { font: 500 8.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #7c7f93; }
+      .code { font: 700 22px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8839ef; }
+      .dot { animation: pulse 2.6s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+      @media (prefers-reduced-motion: reduce) { .dot { animation: none; } }
+    </style>
+  </defs>
+
+  <clipPath id="cardClip"><rect x="6" y="6" width="1188" height="318" rx="26"/></clipPath>
+  <rect x="6" y="6" width="1188" height="318" rx="26" fill="#eff1f5" stroke="#ccd0da" stroke-width="1.5"/>
+  <g clip-path="url(#cardClip)">
+    <circle cx="1108" cy="42" r="72" fill="#8839ef" opacity="0.09"/>
+    <circle cx="786" cy="300" r="44" fill="#fe640b" opacity="0.09"/>
+  </g>
+
+  <text x="56" y="74" class="kicker">BEN STOKOE / FRONT-END DEVELOPER / LONDON</text>
+  <text x="54" y="151" class="headline">I build the front end of</text>
+  <text x="54" y="213" class="headline">sites you <tspan fill="#8839ef">already use.</tspan></text>
+
+  <rect x="54" y="250" width="252" height="38" rx="19" fill="#e6e9ef" stroke="#ccd0da"/>
+  <circle class="dot" cx="75" cy="269" r="5" fill="#40a02b"/>
+  <text x="89" y="274" class="status">Available for contract work</text>
+  <text x="326" y="274" class="stats">12 YRS IN TECH  ·  9 IN REACT</text>
+
+  <rect x="824" y="78" width="326" height="202" rx="18" transform="rotate(3 987 179)" fill="#8839ef" opacity="0.14"/>
+
+  <g transform="rotate(-1.4 971 168)">
+    <rect x="808" y="66" width="326" height="204" rx="16" fill="#eff1f5" stroke="#bcc0cc" stroke-width="1.5" filter="url(#shadow)"/>
+    <path d="M824 66h294a16 16 0 0116 16v10H808V82a16 16 0 0116-16z" fill="#e6e9ef"/>
+    <path d="M808 92h326" stroke="#ccd0da" stroke-width="1"/>
+    <circle cx="826" cy="80" r="4" fill="#d20f39"/>
+    <circle cx="842" cy="80" r="4" fill="#df8e1d"/>
+    <circle cx="858" cy="80" r="4" fill="#40a02b"/>
+    <rect x="878" y="73" width="206" height="14" rx="7" fill="#eff1f5" stroke="#ccd0da"/>
+    <text x="981" y="83.5" class="url" text-anchor="middle">benstokoe.co.uk</text>
+
+    <rect x="826" y="108" width="52" height="5" rx="2.5" fill="#ccd0da"/>
+    <rect x="826" y="121" width="130" height="12" rx="4" fill="#bcc0cc"/>
+    <rect x="826" y="139" width="96" height="10" rx="4" fill="#8839ef"/>
+    <rect x="826" y="158" width="54" height="16" rx="8" fill="#8839ef"/>
+    <rect x="886" y="158" width="44" height="16" rx="8" fill="none" stroke="#bcc0cc"/>
+
+    <rect x="970" y="108" width="66" height="70" rx="9" fill="#e6e9ef" stroke="#ccd0da"/>
+    <rect x="978" y="116" width="50" height="32" rx="5" fill="#dce0e8"/>
+    <circle cx="1003" cy="132" r="9" fill="#fe640b" opacity="0.8"/>
+    <rect x="978" y="157" width="36" height="5" rx="2.5" fill="#bcc0cc"/>
+    <rect x="978" y="167" width="24" height="4" rx="2" fill="#ccd0da"/>
+
+    <rect x="1044" y="108" width="64" height="70" rx="9" fill="#dce0e8" stroke="#ccd0da"/>
+    <rect x="1052" y="116" width="48" height="32" rx="5" fill="#e6e9ef"/>
+    <circle cx="1076" cy="132" r="10" fill="#ea76cb" opacity="0.8"/>
+    <rect x="1052" y="157" width="32" height="5" rx="2.5" fill="#bcc0cc"/>
+    <rect x="1052" y="167" width="22" height="4" rx="2" fill="#ccd0da"/>
+
+    <rect x="824" y="188" width="88" height="62" rx="9" fill="#e6e9ef" stroke="#ccd0da"/>
+    <rect x="832" y="196" width="72" height="28" rx="5" fill="#8839ef" opacity="0.14"/>
+    <circle cx="846" cy="210" r="7" fill="#8839ef" opacity="0.85"/>
+    <rect x="832" y="232" width="44" height="5" rx="2.5" fill="#bcc0cc"/>
+    <rect x="832" y="242" width="28" height="4" rx="2" fill="#ccd0da"/>
+
+    <rect x="920" y="188" width="88" height="62" rx="9" fill="#e6e9ef" stroke="#ccd0da"/>
+    <rect x="928" y="196" width="72" height="28" rx="5" fill="#fe640b" opacity="0.15"/>
+    <circle cx="942" cy="210" r="7" fill="#fe640b" opacity="0.85"/>
+    <rect x="928" y="232" width="40" height="5" rx="2.5" fill="#bcc0cc"/>
+    <rect x="928" y="242" width="26" height="4" rx="2" fill="#ccd0da"/>
+
+    <rect x="1016" y="188" width="88" height="62" rx="9" fill="#e6e9ef" stroke="#ccd0da"/>
+    <rect x="1024" y="196" width="72" height="28" rx="5" fill="#179299" opacity="0.16"/>
+    <circle cx="1038" cy="210" r="7" fill="#179299" opacity="0.85"/>
+    <rect x="1024" y="232" width="42" height="5" rx="2.5" fill="#bcc0cc"/>
+    <rect x="1024" y="242" width="24" height="4" rx="2" fill="#ccd0da"/>
+  </g>
+
+  <rect x="1028" y="36" width="118" height="32" rx="16" fill="#8839ef" filter="url(#shadowSmall)"/>
+  <text x="1087" y="56.5" class="tag" text-anchor="middle">React · Astro</text>
+
+  <rect x="748" y="216" width="106" height="58" rx="14" fill="#e6e9ef" stroke="#bcc0cc" filter="url(#shadowSmall)"/>
+  <text x="801" y="249" class="code" text-anchor="middle">&lt;/&gt;</text>
+  <rect x="778" y="258" width="46" height="4" rx="2" fill="#ccd0da"/>
+</svg>
