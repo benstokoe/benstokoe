@@ -38,7 +38,6 @@ I'm Ben, a senior front-end developer in London. For twelve years I've built the
 
 - **[cairn](https://github.com/benstokoe/cairn)** · TypeScript — a quiet dashboard for merged PRs, landed lines, 12-week history and streaks
 - **[portfolio](https://github.com/benstokoe/portfolio)** · Astro — this site, built from local markdown and deployed to Cloudflare Workers
-- **[good-parent](https://github.com/benstokoe/good-parent)** · TypeScript — an Expo / React Native port of a SwiftUI macOS app
 
 ### Elsewhere
 
