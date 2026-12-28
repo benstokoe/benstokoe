@@ -36,6 +36,7 @@ I'm Ben, a senior front-end developer in London. For twelve years I've built the
 
 ### In the open
 
+- **[abandoned](https://github.com/benstokoe/abandoned)** · Astro — a museum of vibe-coded things their owners stopped pushing, refreshed daily by GitHub Actions
 - **[cairn](https://github.com/benstokoe/cairn)** · TypeScript — a quiet dashboard for merged PRs, landed lines, 12-week history and streaks
 - **[portfolio](https://github.com/benstokoe/portfolio)** · Astro — this site, built from local markdown and deployed to Cloudflare Workers
 
